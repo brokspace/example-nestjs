@@ -1,0 +1,14 @@
+# Code owners. The last matching pattern wins. Every owner needs write access to this repository.
+# Sensitive paths are repeated on purpose: if another team is ever added to the default rule, they stay maintainers-only.
+# @paulowdev stays next to the team on every rule during the transition.
+* @brokspace/maintainers @paulowdev
+
+# Files that configure agents and MCP servers run code on the machine of whoever opens the project
+/.github/ @brokspace/maintainers @paulowdev
+/.mcp.json @brokspace/maintainers @paulowdev
+/.agents/ @brokspace/maintainers @paulowdev
+/.claude/ @brokspace/maintainers @paulowdev
+/.brokspace/ @brokspace/maintainers @paulowdev
+package.json @brokspace/maintainers @paulowdev
+pnpm-lock.yaml @brokspace/maintainers @paulowdev
+pnpm-workspace.yaml @brokspace/maintainers @paulowdev
